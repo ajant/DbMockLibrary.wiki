@@ -20,7 +20,7 @@ initDataContainer
 ------------------------------
 Initializes dummy data.
 ```
-DataContainer::initDataContainer(['collection' => ['row1' => ['column1' => 1]]]);
+DataContainer::initDataContainer(['collection1' => ['row1' => ['field1' => 1]]]);
 ```
 resetData
 ------------------------------
