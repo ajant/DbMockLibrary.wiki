@@ -1,6 +1,6 @@
 DbMockLibrary\DataContainer
 ===========================
-DataContainer extends Base class and is therefore singleton as well. It provides most basic features for handling dummy data. On its own, it is not terribly useful for the users, but its features form the backbone of the library, while providing nice code separation.
+DataContainer extends [Base](https://github.com/ajant/DbMockLibrary/wiki/Base) class and is therefore singleton as well. It provides most basic features for handling dummy data. On its own, it is not terribly useful for the users, but its features form the backbone of the library, while providing nice code separation.
 Usage examples
 ==============================
 For additional help, look at the tests, additional input scenarios are tested.
