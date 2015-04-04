@@ -8,11 +8,13 @@ Mock data should be a three-dimensional array, in order to simulate database wit
   'collection1' => [], // empty collection
   'collection2' => [
     'row1' => ['field1' => 1]
-    'row2' => ['field1' => 2, 'field1' => 2]
+    'row2' => ['field1' => 2, 'field1' => [1, true]]
   ]
 ]
 ```
 Dummy data represents schemaless database (such as [MongoDB](https://www.mongodb.org/)) and provides no referential integrity features, at the moment, but those features are implemented to a degree in the [DependencyHandler](https://github.com/ajant/DbMockLibrary/wiki/DependencyHandler) class.
+
+Library will always use encapsulating array as a database, its sub-arrays as collections (or tables in SQL terminology) and their sub-arrays as documents (rows in SQL terminology). All those terms are used interchangeably in this wiki, to emphasize implementation neutrality of the library.
 Usage examples
 ==============================
 For additional help, look at the tests, additional input scenarios are tested.
