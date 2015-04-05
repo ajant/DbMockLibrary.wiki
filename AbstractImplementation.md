@@ -1,6 +1,7 @@
 DbMockLibrary\AbstractImplementation
 ===========================
 AbstractImplementation extends [DependencyHandler](https://github.com/ajant/DbMockLibrary/wiki/DependencyHandler) class and is abstract, while class that extend it are therefore singletons as well. It provides set of common database-agnostic features that are required for concrete database implementations.
+Usage examples
 ==============================
 For additional help, look at the tests, additional input scenarios are tested.
 setUp(array $records = [])
