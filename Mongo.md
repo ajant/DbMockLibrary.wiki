@@ -8,7 +8,5 @@ initMongo(array $initialData, $database, array $dependencies)
 ------------------------------
 Initializes connection to Mongo database as well as dummy data and dependency data.
 ```
-DataContainer::setUp(['collection' => ['id1', 'id2']]);
-DataContainer::setUp(['collection']);
-DataContainer::setUp([]);
+Mongo::initMongo(['collection' => 'row' => ['field' => 1]], 'foo', []);
 ```
